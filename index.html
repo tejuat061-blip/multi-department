@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Department Resource Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Resource Management System</h1>
+        <p>Multi-Department Organization</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#departments">Departments</a>
+        <a href="#resources">Resources</a>
+        <a href="#employees">Employees</a>
+        <a href="#allocation">Allocation</a>
+        <a href="#reports">Reports</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+            <div class="dashboard-container">
+
+                <div class="card">
+                    <h3>Total Departments</h3>
+                    <p>5</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Employees</h3>
+                    <p>50</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Resources</h3>
+                    <p>100</p>
+                </div>
+
+                <div class="card">
+                    <h3>Allocated Resources</h3>
+                    <p>65</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Departments -->
+        <section id="departments">
+            <h2>Department Management</h2>
+
+            <table>
+                <tr>
+                    <th>Department ID</th>
+                    <th>Department Name</th>
+                    <th>Manager</th>
+                </tr>
+
+                <tr>
+                    <td>101</td>
+                    <td>Human Resources</td>
+                    <td>Arun</td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>Information Technology</td>
+                    <td>Priya</td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>Finance</td>
+                    <td>Rahul</td>
+                </tr>
+
+                <tr>
+                    <td>104</td>
+                    <td>Marketing</td>
+                    <td>Divya</td>
+                </tr>
+
+                <tr>
+                    <td>105</td>
+                    <td>Operations</td>
+                    <td>Karthik</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Resources -->
+        <section id="resources">
+            <h2>Resource Management</h2>
+
+            <table>
+                <tr>
+                    <th>Resource ID</th>
+                    <th>Resource Name</th>
+                    <th>Quantity</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>R101</td>
+                    <td>Laptop</td>
+                    <td>25</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>R102</td>
+                    <td>Printer</td>
+                    <td>10</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>R103</td>
+                    <td>Projector</td>
+                    <td>5</td>
+                    <td>Allocated</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Employees -->
+        <section id="employees">
+            <h2>Employee Management</h2>
+
+            <table>
+                <tr>
+                    <th>Employee ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Designation</th>
+                </tr>
+
+                <tr>
+                    <td>E101</td>
+                    <td>Arun</td>
+                    <td>HR</td>
+                    <td>Manager</td>
+                </tr>
+
+                <tr>
+                    <td>E102</td>
+                    <td>Priya</td>
+                    <td>IT</td>
+                    <td>Developer</td>
+                </tr>
+
+                <tr>
+                    <td>E103</td>
+                    <td>Rahul</td>
+                    <td>Finance</td>
+                    <td>Accountant</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Allocation -->
+        <section id="allocation">
+            <h2>Resource Allocation</h2>
+
+            <form id="allocationForm">
+                <label>Employee Name:</label>
+                <input type="text" placeholder="Enter employee name"
+                    required>
+
+                <label>Resource Name:</label>
+                <input type="text" placeholder="Enter resource name"
+                    required>
+
+                <label>Department:</label>
+                <select required>
+                    <option value="">Select Department</option>
+                    <option>HR</option>
+                    <option>IT</option>
+                    <option>Finance</option>
+                    <option>Marketing</option>
+                    <option>Operations</option>
+                </select>
+
+                <button type="submit">Allocate Resource</button>
+            </form>
+        </section>
+
+        <!-- Reports -->
+        <section id="reports">
+            <h2>Reports</h2>
+            <p>View department-wise resource allocation
+                and employee information.</p>
+            <button onclick="window.print()">Print Report</button>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Multi-Department Organization Resource Management System</p>
+        <p>Developed by DEVIKA M | B-Tech IT</p>
+        <p>Nehru Institute of Technology</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
